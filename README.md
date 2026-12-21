@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vedantpandya.dev"><img width="1200" height="630" alt="og" src="https://github.com/user-attachments/assets/095e788f-cda0-4e17-9da6-f810f88133b0" /></a>
+  <!-- <a href="https://vedantpandya.dev"><img width="1200" height="630" alt="og" src="https://github.com/user-attachments/assets/095e788f-cda0-4e17-9da6-f810f88133b0" /></a> -->
 </p>
 
 <h1 align="center">Vedant Pandya</h1>
@@ -37,6 +37,8 @@ Designing **PEM-JEPA**, the follow-up to EPM-JEPA. It tests whether experience s
 ## Papers
 
 **[EPM-JEPA: Operator-Side Experience Modulation in JEPA-Family World Models](https://arxiv.org/abs/2606.12979)**<br/>
+
+<img width="1200" height="630" alt="og-epm-jepa" src="https://github.com/user-attachments/assets/5576ad31-4b42-4ef3-8e17-0070ca2d4a52" />
 Sole author · arXiv preprint, June 2026<br/>
 Should past experience change a world model's weights or its hidden state? A pre-registered test, with a null result reported as one. Version 2 (December 2026) re-runs all models for equal training time with five seeds; the outcome is unchanged.<br/>
 Cited by [LeMémoire](https://arxiv.org/abs/2611.38780) (Pinon et al., 2026).
@@ -60,6 +62,8 @@ Cited by [LeMémoire](https://arxiv.org/abs/2611.38780) (Pinon et al., 2026).
 </details>
 
 **[Progressive Training for Explainable Citation-Grounded Dialogue: Reducing Hallucination to Zero in English-Hindi LLMs](https://arxiv.org/abs/2603.18911)**<br/>
+
+<img width="1200" height="630" alt="og" src="https://github.com/user-attachments/assets/095e788f-cda0-4e17-9da6-f810f88133b0" />
 Sole author · arXiv preprint, March 2026<br/>
 A four-stage training pipeline, tested on six models from 250M to 7B parameters. Encoder-decoder models reached a 0.0% hallucination rate on an automatic metric.
 
